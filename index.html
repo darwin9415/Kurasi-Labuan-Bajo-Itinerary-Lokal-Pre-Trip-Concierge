@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FAF8F5">
+  <meta name="description" content="Kurasi pre-trip dan local concierge independen di Labuan Bajo. Itinerary realistis, rekomendasi lokal, dan koordinasi vendor darat—tanpa ribet.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kurasi Labuan Bajo | Itinerary Lokal & Pre-Trip Concierge">
+  <meta property="og:description" content="Itinerary realistis, rekomendasi lokal, dan koordinasi vendor darat di Labuan Bajo.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <title>Kurasi Labuan Bajo | Itinerary Lokal & Pre-Trip Concierge</title>
+
+  <!-- Tailwind CSS via CDN, sesuai brief. -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FAF8F5', ink: '#1F2937', ocean: '#0F4C5C', terracotta: '#C87D55', sand: '#E9DFD2', mist: '#EAF1EF'
+          },
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            serif: ['Georgia', 'Cambria', 'Times New Roman', 'serif']
+          },
+          boxShadow: { soft: '0 18px 55px rgba(31, 41, 55, .08)' }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <style>
+    :root { color-scheme: light; }
+    html { scroll-behavior: smooth; }
+    body { background: #FAF8F5; color: #1F2937; font-family: 'DM Sans', ui-sans-serif, system-ui, sans-serif; }
+    .serif { font-family: 'DM Serif Display', Georgia, serif; }
+    .grain { background-image: radial-gradient(rgba(15,76,92,.09) .65px, transparent .65px); background-size: 13px 13px; }
+    .tab-btn[aria-selected="true"] { color: #0F4C5C; border-color: #0F4C5C; background: #EAF1EF; }
+    .focus-ring:focus-visible { outline: 3px solid rgba(200,125,85,.55); outline-offset: 3px; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+  </style>
+</head>
+<body class="antialiased">
+  <!-- Nama brand yang dipilih; ubah title, navbar, footer, dan pesan WA bersamaan jika kelak rebranding. -->
+  <header class="relative z-10">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 sm:px-8 lg:px-12" aria-label="Navigasi utama">
+      <a href="#atas" class="focus-ring flex items-center gap-3 rounded-lg" aria-label="Kurasi Labuan Bajo, ke halaman utama">
+        <span class="grid h-10 w-10 place-items-center rounded-full bg-ocean text-cream">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 15.5c2.1 0 2.1-1.5 4.2-1.5s2.1 1.5 4.2 1.5 2.1-1.5 4.2-1.5 2.1 1.5 4.2 1.5M3 19c2.1 0 2.1-1.5 4.2-1.5s2.1 1.5 4.2 1.5 2.1-1.5 4.2-1.5 2.1 1.5 4.2 1.5M6.5 10.5 12 5l5.5 5.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="text-sm font-bold tracking-[.08em] text-ocean sm:text-base">Kurasi Labuan Bajo</span>
+      </a>
+      <a href="#konsultasi" class="focus-ring inline-flex items-center gap-2 rounded-full bg-terracotta px-4 py-2.5 text-xs font-semibold text-white shadow-sm transition hover:bg-[#ad6845] sm:px-5 sm:text-sm">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-11.2 6.5L4 19l1.1-4.5A7.5 7.5 0 1 1 20 11.5Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Konsultasi via WhatsApp
+      </a>
+    </nav>
+  </header>
+
+  <main id="atas">
+    <!-- HERO -->
+    <section class="relative overflow-hidden">
+      <div class="pointer-events-none absolute -right-24 top-0 h-[30rem] w-[30rem] rounded-full bg-[#e9dfd2]/55 blur-3xl"></div>
+      <div class="mx-auto grid max-w-7xl items-center gap-12 px-5 pb-16 pt-9 sm:px-8 sm:pb-24 lg:grid-cols-[1.05fr_.95fr] lg:px-12 lg:pb-28 lg:pt-14">
+        <div class="relative z-10">
+          <div class="mb-6 inline-flex items-center gap-2 rounded-full border border-ocean/15 bg-white/70 px-3.5 py-2 text-[11px] font-semibold uppercase tracking-[.16em] text-ocean sm:text-xs">
+            <span class="h-1.5 w-1.5 rounded-full bg-terracotta"></span> Lokal • Personal • Jujur
+          </div>
+          <h1 class="serif max-w-3xl text-[2.7rem] leading-[1.08] tracking-[-.035em] text-ink sm:text-6xl lg:text-[4.25rem]">Labuan Bajo lebih santai, <span class="text-ocean">tanpa ribet</span> dari sebelum berangkat.</h1>
+          <p class="mt-6 max-w-xl text-base leading-7 text-ink/70 sm:text-lg sm:leading-8">Itinerary mikro yang realistis, rekomendasi makan dan kopi lokal, plus bantuan koordinasi transportasi darat—dikurasi oleh orang lokal yang peduli pada detail.</p>
+          <div class="mt-8 flex flex-col items-start gap-3 sm:flex-row sm:items-center">
+            <a href="#konsultasi" class="focus-ring inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-terracotta px-6 py-3 text-sm font-bold text-white shadow-[0_10px_25px_rgba(200,125,85,.25)] transition hover:-translate-y-0.5 hover:bg-[#ad6845]">
+              Cek Slot Kurasi Minggu Ini
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+          <p class="mt-3 flex items-center gap-2 text-xs leading-5 text-ink/60"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 8v4l2.5 1.5M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Slot terbatas: maksimal 3 grup/minggu agar pendampingan tetap personal.</p>
+          <div class="mt-9 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-medium text-ink/60">
+            <span class="flex items-center gap-2"><span class="text-terracotta">✳</span> Kurasi independen</span>
+            <span class="flex items-center gap-2"><span class="text-terracotta">✳</span> Tanpa jebakan turis</span>
+            <span class="flex items-center gap-2"><span class="text-terracotta">✳</span> NTT, Indonesia</span>
+          </div>
+        </div>
+        <div class="relative mx-auto w-full max-w-xl lg:ml-auto">
+          <div class="absolute -left-5 top-12 h-20 w-20 rounded-full border border-terracotta/35 sm:-left-8 sm:h-28 sm:w-28"></div>
+          <div class="relative min-h-[370px] overflow-hidden rounded-[2rem] bg-ocean shadow-soft sm:min-h-[460px]">
+            <img src="assets/labuan-bajo-harbor.webp" alt="Perahu dan kapal di Teluk Labuan Bajo, dikelilingi perbukitan hijau" class="absolute inset-0 h-full w-full object-cover object-center" fetchpriority="high" width="1800" height="1200">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#102f39]/85 via-[#102f39]/15 to-[#102f39]/10"></div>
+            <div class="relative z-10 flex min-h-[370px] flex-col justify-between p-6 sm:min-h-[460px] sm:p-8">
+              <div class="flex items-start justify-between">
+                <span class="rounded-full border border-white/30 bg-white/15 px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[.18em] text-white backdrop-blur-sm">Flores, Nusa Tenggara Timur</span>
+                <span class="grid h-10 w-10 place-items-center rounded-full border border-white/35 bg-white/10 text-white backdrop-blur-sm" aria-label="Lokasi Labuan Bajo"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.6"/></svg></span>
+              </div>
+              <div class="max-w-xs text-white">
+                <p class="serif text-3xl leading-tight sm:text-4xl">Pelan-pelan saja.<br>Yang penting pas.</p>
+                <p class="mt-3 text-sm leading-6 text-white/80">Ruang untuk menikmati tempat, bukan sekadar mengejar daftar.</p>
+              </div>
+              <p class="absolute bottom-2 right-6 text-[9px] text-white/75 sm:right-8">Foto: Teras Dondon / Pexels</p>
+            </div>
+            <div class="absolute -bottom-5 -right-3 z-20 max-w-[210px] rounded-2xl border border-white/60 bg-cream px-4 py-3.5 shadow-soft sm:-right-5 sm:max-w-[235px] sm:px-5">
+              <p class="text-[10px] font-bold uppercase tracking-[.16em] text-terracotta">Catatan lokal</p>
+              <p class="mt-1 text-xs leading-5 text-ink/75">Jadwal yang punya jeda biasanya terasa lebih berkesan.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MASALAH VS SOLUSI -->
+    <section class="bg-white py-16 sm:py-20">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="text-xs font-bold uppercase tracking-[.2em] text-terracotta">Perjalanan yang lebih masuk akal</p>
+          <h2 class="serif mt-3 text-3xl leading-tight text-ink sm:text-4xl">Bukan tambah banyak agenda.<br class="hidden sm:block"> Tapi lebih pas untuk Anda.</h2>
+          <p class="mt-4 text-sm leading-6 text-ink/65 sm:text-base">Tiga hal kecil yang sering bikin perjalanan terasa melelahkan—dan cara kami membantu merapikannya.</p>
+        </div>
+        <div class="mt-10 grid gap-4 md:grid-cols-3 md:gap-5">
+          <article class="rounded-2xl border border-[#eee8df] bg-cream p-6 sm:p-7">
+            <span class="grid h-11 w-11 place-items-center rounded-xl bg-[#f3e6db] text-terracotta"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 8v4l3 2m6-2a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h3 class="mt-5 text-base font-bold">Agenda terasa kejar-kejaran</h3>
+            <p class="mt-2 text-sm leading-6 text-ink/65">Waktu tempuh dan jeda istirahat sering terlewat saat menyusun itinerary sendiri.</p>
+            <div class="mt-5 border-t border-sand pt-4"><p class="text-[10px] font-bold uppercase tracking-[.16em] text-ocean">Kami bantu</p><p class="mt-1 text-sm leading-5 text-ink/75">Susun jam yang realistis dengan ruang bernapas di antaranya.</p></div>
+          </article>
+          <article class="rounded-2xl border border-[#eee8df] bg-cream p-6 sm:p-7">
+            <span class="grid h-11 w-11 place-items-center rounded-xl bg-[#e4eeeb] text-ocean"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-4.5 7-11V5l-7-3-7 3v5c0 6.5 7 11 7 11Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h3 class="mt-5 text-base font-bold">Bingung memilih vendor</h3>
+            <p class="mt-2 text-sm leading-6 text-ink/65">Informasi daring kadang tidak cukup untuk tahu kecocokan layanan dengan kebutuhan Anda.</p>
+            <div class="mt-5 border-t border-sand pt-4"><p class="text-[10px] font-bold uppercase tracking-[.16em] text-ocean">Kami bantu</p><p class="mt-1 text-sm leading-5 text-ink/75">Bagikan kontak vendor darat untuk Anda hubungi langsung.</p></div>
+          </article>
+          <article class="rounded-2xl border border-[#eee8df] bg-cream p-6 sm:p-7">
+            <span class="grid h-11 w-11 place-items-center rounded-xl bg-[#edf0e8] text-[#71815f]"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 15a9 9 0 1 1 17.2 3M3 15l3-3m-3 3 3 3m15-3h-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+            <h3 class="mt-5 text-base font-bold">Cuaca bisa mengubah rencana</h3>
+            <p class="mt-2 text-sm leading-6 text-ink/65">Tanpa opsi cadangan, perubahan kondisi bisa terasa mendadak dan membingungkan.</p>
+            <div class="mt-5 border-t border-sand pt-4"><p class="text-[10px] font-bold uppercase tracking-[.16em] text-ocean">Kami bantu</p><p class="mt-1 text-sm leading-5 text-ink/75">Tambahkan alternatif yang lebih fleksibel untuk aktivitas darat.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PREVIEW ITINERARY -->
+    <section class="py-16 sm:py-24">
+      <div class="mx-auto grid max-w-7xl gap-10 px-5 sm:px-8 lg:grid-cols-[.76fr_1.24fr] lg:items-start lg:gap-16 lg:px-12">
+        <div class="lg:sticky lg:top-8">
+          <p class="text-xs font-bold uppercase tracking-[.2em] text-terracotta">Preview transparan</p>
+          <h2 class="serif mt-3 text-3xl leading-tight text-ink sm:text-4xl">Seperti apa kurasi yang realistis?</h2>
+          <p class="mt-4 text-sm leading-6 text-ink/65 sm:text-base sm:leading-7">Ini contoh ritme perjalanan, bukan jadwal baku. Aktivitas dan waktunya akan disesuaikan dengan tanggal, cuaca, titik jemput, dan preferensi Anda.</p>
+          <figure class="mt-6 overflow-hidden rounded-2xl border border-white bg-white p-2 shadow-soft">
+            <img src="assets/padar-island.webp" alt="Teluk berair biru dan bukit kering di Pulau Padar" class="h-48 w-full rounded-xl object-cover object-center" loading="lazy" width="1800" height="1200">
+            <figcaption class="flex items-center justify-between gap-3 px-2 pb-1 pt-3 text-[10px] text-ink/55"><span>Gambaran bentang alam sekitar Labuan Bajo</span><a href="https://www.pexels.com/photo/padar-island-at-labuan-bajo-indonesia-16609699/" target="_blank" rel="noopener noreferrer" class="shrink-0 underline underline-offset-2">Foto: Ronny Buol / Pexels</a></figcaption>
+          </figure>
+          <div class="mt-6 rounded-2xl border border-ocean/10 bg-mist p-5">
+            <div class="flex gap-3"><span class="mt-0.5 text-ocean"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v2m0 14v2m9-9h-2M5 12H3m15.36-6.36-1.42 1.42M7.06 16.94l-1.42 1.42m12.72 0-1.42-1.42M7.06 7.06 5.64 5.64M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span><div><p class="text-sm font-bold text-ocean">Catatan cuaca & logistik</p><p class="mt-1 text-xs leading-5 text-ink/65">Keberangkatan kapal dan aktivitas laut mengikuti operator, cuaca, dan kondisi resmi saat itu. Jadwal di bawah hanya ilustrasi untuk hari darat.</p></div></div>
+          </div>
+          <!-- PDF contoh lokal; ganti tautan ini bila Anda memiliki contoh itinerary final sendiri. -->
+          <a href="assets/contoh-itinerary-labuan-bajo.pdf" target="_blank" rel="noopener noreferrer" class="focus-ring mt-5 inline-flex items-center gap-2 rounded-lg text-sm font-semibold text-ocean underline decoration-ocean/35 underline-offset-4 hover:decoration-ocean">Lihat contoh format itinerary (PDF)<svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m-11 4L20 4m0 9v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+        <div class="overflow-hidden rounded-[1.75rem] border border-[#eae4da] bg-white shadow-soft">
+          <div class="flex flex-col gap-4 border-b border-[#eee8df] bg-[#f7f3ed] p-5 sm:flex-row sm:items-end sm:justify-between sm:px-7 sm:pt-7">
+            <div><p class="text-[10px] font-bold uppercase tracking-[.18em] text-terracotta">Contoh itinerary</p><h3 class="serif mt-1 text-2xl text-ink sm:text-3xl">3H2M Santai & Anti-Ribet</h3></div>
+            <span class="w-fit rounded-full bg-white px-3 py-1.5 text-[10px] font-semibold text-ink/60">Contoh hari darat</span>
+          </div>
+          <div class="flex gap-2 border-b border-[#eee8df] px-4 pt-4 sm:px-7" role="tablist" aria-label="Pilih hari itinerary">
+            <button class="tab-btn focus-ring rounded-t-xl border-b-2 border-transparent px-4 py-2.5 text-xs font-bold text-ink/60 transition sm:text-sm" role="tab" id="tab-hari1" aria-controls="panel-hari1" aria-selected="true" tabindex="0" data-day="1">Hari 1</button>
+            <button class="tab-btn focus-ring rounded-t-xl border-b-2 border-transparent px-4 py-2.5 text-xs font-bold text-ink/60 transition sm:text-sm" role="tab" id="tab-hari2" aria-controls="panel-hari2" aria-selected="false" tabindex="-1" data-day="2">Hari 2</button>
+            <button class="tab-btn focus-ring rounded-t-xl border-b-2 border-transparent px-4 py-2.5 text-xs font-bold text-ink/60 transition sm:text-sm" role="tab" id="tab-hari3" aria-controls="panel-hari3" aria-selected="false" tabindex="-1" data-day="3">Hari 3</button>
+          </div>
+          <div class="p-5 sm:px-7 sm:py-6">
+            <div id="panel-hari1" role="tabpanel" aria-labelledby="tab-hari1" class="day-panel">
+              <p class="mb-5 text-xs leading-5 text-ink/55">Tiba, adaptasi, dan kenali area sekitar tanpa langsung memadatkan agenda.</p>
+              <ol class="space-y-0">
+                <li class="grid grid-cols-[4.2rem_1fr] gap-3 border-l border-sand pb-5 pl-4"><span class="text-xs font-bold text-ocean">14.00</span><div><p class="text-sm font-semibold">Check-in & istirahat</p><p class="mt-1 text-xs leading-5 text-ink/60">Sisakan waktu untuk perjalanan dari bandara dan proses masuk penginapan.</p></div></li>
+                <li class="grid grid-cols-[4.2rem_1fr] gap-3 border-l border-sand pb-5 pl-4"><span class="text-xs font-bold text-ocean">16.30</span><div><p class="text-sm font-semibold">Jalan ringan di area kota</p><p class="mt-1 text-xs leading-5 text-ink/60">Pilih satu titik santai dekat penginapan; hindari menyeberang kota saat jam sibuk.</p></div></li>
+                <li class="grid grid-cols-[4.2rem_1fr] gap-3 pl-4"><span class="text-xs font-bold text-ocean">18.30</span><div><p class="text-sm font-semibold">Makan malam & persiapan besok</p><p class="mt-1 text-xs leading-5 text-ink/60">Konfirmasi ulang titik kumpul langsung ke penyedia aktivitas jika ada.</p></div></li>
+              </ol>
+              <div class="mt-6 rounded-xl bg-[#f7f3ed] p-4"><p class="text-[10px] font-bold uppercase tracking-[.15em] text-terracotta">Rencana cadangan</p><p class="mt-1 text-xs leading-5 text-ink/70">Jika tiba terlambat, lewati jalan sore dan pilih makan dekat penginapan.</p></div>
+            </div>
+            <div id="panel-hari2" role="tabpanel" aria-labelledby="tab-hari2" class="day-panel hidden" hidden>
+              <p class="mb-5 text-xs leading-5 text-ink/55">Satu fokus utama di pagi hari, lalu waktu longgar untuk pulih dan menikmati kota.</p>
+              <ol class="space-y-0">
+                <li class="grid grid-cols-[4.2rem_1fr] gap-3 border-l border-sand pb-5 pl-4"><span class="text-xs font-bold text-ocean">07.30</span><div><p class="text-sm font-semibold">Sarapan & cek kondisi</p><p class="mt-1 text-xs leading-5 text-ink/60">Konfirmasi rencana ke operator aktivitas; cek cuaca dan instruksi terbaru.</p></div></li>
+                <li class="grid grid-cols-[4.2rem_1fr] gap-3 border-l border-sand pb-5 pl-4"><span class="text-xs font-bold text-ocean">09.00</span><div><p class="text-sm font-semibold">Aktivitas pilihan / agenda darat</p><p class="mt-1 text-xs leading-5 text-ink/60">Untuk kegiatan laut, durasi dan keberangkatan mengikuti operator—bukan jadwal kurasi ini.</p></div></li>
+                <li class="grid grid-cols-[4.2rem_1fr] gap-3 pl-4"><span class="text-xs font-bold text-ocean">16.00</span><div><p class="text-sm font-semibold">Istirahat, kopi, lalu makan malam</p><p class="mt-1 text-xs leading-5 text-ink/60">Tidak perlu menambah banyak titik; pilih yang dekat dan sesuai energi hari itu.</p></div></li>
+              </ol>
+              <div class="mt-6 rounded-xl bg-[#f7f3ed] p-4"><p class="text-[10px] font-bold uppercase tracking-[.15em] text-terracotta">Rencana cadangan</p><p class="mt-1 text-xs leading-5 text-ink/70">Jika cuaca tidak mendukung aktivitas laut, hubungi operator untuk kebijakan mereka; gunakan waktu untuk agenda darat.</p></div>
+            </div>
+            <div id="panel-hari3" role="tabpanel" aria-labelledby="tab-hari3" class="day-panel hidden" hidden>
+              <p class="mb-5 text-xs leading-5 text-ink/55">Pagi yang fleksibel, dengan buffer sebelum jadwal keberangkatan.</p>
+              <ol class="space-y-0">
+                <li class="grid grid-cols-[4.2rem_1fr] gap-3 border-l border-sand pb-5 pl-4"><span class="text-xs font-bold text-ocean">08.00</span><div><p class="text-sm font-semibold">Sarapan & beres-beres</p><p class="mt-1 text-xs leading-5 text-ink/60">Cek jam check-out serta penitipan barang langsung dengan penginapan.</p></div></li>
+                <li class="grid grid-cols-[4.2rem_1fr] gap-3 border-l border-sand pb-5 pl-4"><span class="text-xs font-bold text-ocean">09.30</span><div><p class="text-sm font-semibold">Kopi atau belanja seperlunya</p><p class="mt-1 text-xs leading-5 text-ink/60">Pilih lokasi yang searah dan tetap dekat dengan titik keberangkatan berikutnya.</p></div></li>
+                <li class="grid grid-cols-[4.2rem_1fr] gap-3 pl-4"><span class="text-xs font-bold text-ocean">11.30</span><div><p class="text-sm font-semibold">Buffer perjalanan ke bandara</p><p class="mt-1 text-xs leading-5 text-ink/60">Waktu jemput dan durasi tempuh perlu dikonfirmasi ke pengemudi sesuai kondisi hari itu.</p></div></li>
+              </ol>
+              <div class="mt-6 rounded-xl bg-[#f7f3ed] p-4"><p class="text-[10px] font-bold uppercase tracking-[.15em] text-terracotta">Rencana cadangan</p><p class="mt-1 text-xs leading-5 text-ink/70">Jika jadwal penerbangan lebih pagi, hilangkan agenda kopi dan prioritaskan buffer keberangkatan.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAKET & HARGA -->
+    <section id="paket" class="bg-ocean py-16 text-white sm:py-24">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="text-xs font-bold uppercase tracking-[.2em] text-[#f0bd9f]">Jelas sejak awal</p>
+          <h2 class="serif mt-3 text-3xl leading-tight sm:text-4xl">Pilih dukungan yang Anda perlukan.</h2>
+          <p class="mt-4 text-sm leading-6 text-white/70 sm:text-base">Tarif jasa berlaku sama untuk pelanggan domestik dari seluruh Indonesia, termasuk layanan di Labuan Bajo. Pengeluaran perjalanan dan pembayaran vendor dibayar langsung oleh Anda.</p>
+        </div>
+        <div class="mx-auto mt-10 grid max-w-5xl gap-5 md:grid-cols-2">
+          <article class="rounded-2xl border border-white/20 bg-white/[.07] p-6 sm:p-8">
+            <p class="text-xs font-bold uppercase tracking-[.16em] text-[#f0bd9f]">Paket 01</p>
+            <h3 class="serif mt-3 text-2xl">Review & Rapikan Itinerary</h3>
+            <p class="mt-5 flex items-baseline gap-2"><span class="text-3xl font-bold tracking-tight">Rp150.000</span><span class="text-xs text-white/60">/ perjalanan</span></p>
+            <p class="mt-3 text-sm leading-6 text-white/70">Untuk Anda yang sudah punya rencana dan ingin mengecek ulang ritmenya.</p>
+            <ul class="mt-6 space-y-3 border-t border-white/15 pt-5 text-sm text-white/85">
+              <li class="flex gap-3"><span class="text-[#f0bd9f]">✓</span>Review rencana perjalanan yang sudah ada</li>
+              <li class="flex gap-3"><span class="text-[#f0bd9f]">✓</span>Rekomendasi makan dan kopi lokal</li>
+              <li class="flex gap-3"><span class="text-[#f0bd9f]">✓</span>Tips logistik dan penyesuaian ritme</li>
+            </ul>
+            <a href="#konsultasi" class="focus-ring mt-7 inline-flex min-h-11 w-full items-center justify-center rounded-full border border-white/45 px-5 text-sm font-semibold transition hover:bg-white hover:text-ocean">Pilih paket ini</a>
+          </article>
+          <article class="relative rounded-2xl border border-[#e8b99c]/60 bg-[#174f5e] p-6 shadow-[0_20px_60px_rgba(0,0,0,.16)] sm:p-8">
+            <span class="absolute right-5 top-5 rounded-full bg-terracotta px-3 py-1 text-[9px] font-bold uppercase tracking-[.13em] text-white">Pendampingan lebih lengkap</span>
+            <p class="text-xs font-bold uppercase tracking-[.16em] text-[#f0bd9f]">Paket 02</p>
+            <h3 class="serif mt-3 max-w-[17rem] text-2xl">Pre-Trip Kurasi + Concierge WA</h3>
+            <p class="mt-5 flex items-baseline gap-2"><span class="text-3xl font-bold tracking-tight">Rp250.000</span><span class="text-xs text-white/60">/ perjalanan</span></p>
+            <p class="mt-3 text-sm leading-6 text-white/70">Dari rencana awal hingga dukungan informasi saat Anda berada di Labuan Bajo.</p>
+            <ul class="mt-6 space-y-3 border-t border-white/15 pt-5 text-sm text-white/85">
+              <li class="flex gap-3"><span class="text-[#f0bd9f]">✓</span>Penyusunan jadwal dari nol</li>
+              <li class="flex gap-3"><span class="text-[#f0bd9f]">✓</span>Kontak vendor darat tepercaya untuk Anda hubungi</li>
+              <li class="flex gap-3"><span class="text-[#f0bd9f]">✓</span>Pendampingan informasi via WhatsApp selama di Labuan Bajo</li>
+            </ul>
+            <a href="#konsultasi" class="focus-ring mt-7 inline-flex min-h-11 w-full items-center justify-center rounded-full bg-terracotta px-5 text-sm font-bold text-white transition hover:bg-[#ad6845]">Pilih paket ini</a>
+          </article>
+        </div>
+        <div class="mx-auto mt-6 flex max-w-5xl flex-col gap-3 rounded-xl border border-white/15 bg-white/[.06] p-4 text-xs leading-5 text-white/75 sm:flex-row sm:items-center sm:justify-between sm:px-6">
+          <p><span class="font-bold text-white">Pembayaran aman:</span> DP 50% di awal, pelunasan setelah draf awal dikirim.</p>
+          <p>Biaya jasa tidak termasuk transportasi, penginapan, makan, tiket, atau pembayaran vendor; tarif tidak dibedakan berdasarkan kota asal pelanggan domestik.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARA KERJA -->
+    <section class="py-16 sm:py-20">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+        <div class="text-center"><p class="text-xs font-bold uppercase tracking-[.2em] text-terracotta">Sesederhana ini</p><h2 class="serif mt-3 text-3xl text-ink sm:text-4xl">Cara kerja</h2></div>
+        <div class="relative mx-auto mt-10 grid max-w-5xl gap-7 md:grid-cols-3 md:gap-10">
+          <div class="hidden border-t border-dashed border-ocean/25 md:absolute md:left-[17%] md:right-[17%] md:top-6 md:block"></div>
+          <article class="relative text-center"><span class="relative z-10 mx-auto grid h-12 w-12 place-items-center rounded-full border border-ocean/20 bg-cream text-sm font-bold text-ocean">01</span><h3 class="mt-4 text-base font-bold">Isi singkat rencana perjalanan</h3><p class="mx-auto mt-2 max-w-xs text-sm leading-6 text-ink/60">Ceritakan tanggal, jumlah orang, dan gaya perjalanan yang Anda suka.</p></article>
+          <article class="relative text-center"><span class="relative z-10 mx-auto grid h-12 w-12 place-items-center rounded-full border border-ocean/20 bg-cream text-sm font-bold text-ocean">02</span><h3 class="mt-4 text-base font-bold">Terima draf & penyesuaian</h3><p class="mx-auto mt-2 max-w-xs text-sm leading-6 text-ink/60">Kami susun draf awal, lalu rapikan bersama sesuai kebutuhan Anda.</p></article>
+          <article class="relative text-center"><span class="relative z-10 mx-auto grid h-12 w-12 place-items-center rounded-full border border-ocean/20 bg-cream text-sm font-bold text-ocean">03</span><h3 class="mt-4 text-base font-bold">Jalan santai di Labuan Bajo</h3><p class="mx-auto mt-2 max-w-xs text-sm leading-6 text-ink/60">Nikmati perjalanan dengan gambaran yang lebih jelas dan fleksibel.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ & BATASAN -->
+    <section class="bg-[#f1eee8] py-16 sm:py-20">
+      <div class="mx-auto grid max-w-7xl gap-10 px-5 sm:px-8 lg:grid-cols-[.8fr_1.2fr] lg:gap-16 lg:px-12">
+        <div><p class="text-xs font-bold uppercase tracking-[.2em] text-terracotta">Transparan dari awal</p><h2 class="serif mt-3 text-3xl leading-tight text-ink sm:text-4xl">Yang kami lakukan,<br>dan yang tidak.</h2><p class="mt-4 text-sm leading-6 text-ink/65">Peran kami adalah membantu Anda merencanakan dengan lebih nyaman—bukan mengambil alih keputusan atau transaksi perjalanan.</p></div>
+        <div class="space-y-3">
+          <details class="group rounded-xl border border-[#e3ddd3] bg-white px-5 py-4" open><summary class="focus-ring flex cursor-pointer list-none items-center justify-between gap-4 rounded text-sm font-bold"><span>Apakah ini agen travel atau tur?</span><span class="text-xl font-normal text-terracotta transition group-open:rotate-45">+</span></summary><p class="mt-3 pr-6 text-sm leading-6 text-ink/65">Bukan. Ini layanan kurasi dan koordinasi independen. Kami tidak menjual tiket, kapal massal, paket tur, atau bertindak sebagai biro perjalanan. Pemesanan dan pembayaran aktivitas dilakukan langsung oleh Anda kepada penyedia.</p></details>
+          <details class="group rounded-xl border border-[#e3ddd3] bg-white px-5 py-4"><summary class="focus-ring flex cursor-pointer list-none items-center justify-between gap-4 rounded text-sm font-bold"><span>Apakah ada refund jika cuaca buruk?</span><span class="text-xl font-normal text-terracotta transition group-open:rotate-45">+</span></summary><p class="mt-3 pr-6 text-sm leading-6 text-ink/65">Biaya kurasi membayar jasa penyusunan dan komunikasi yang sudah dikerjakan, sehingga tidak otomatis dikembalikan karena cuaca atau perubahan rencana. Kebijakan pembatalan, refund, dan keselamatan aktivitas berada pada masing-masing penyedia; silakan konfirmasi langsung sebelum membayar mereka. Kami dapat membantu mengusulkan alternatif agenda darat, tetapi tidak menjamin kondisi cuaca atau operasional.</p></details>
+          <details class="group rounded-xl border border-[#e3ddd3] bg-white px-5 py-4"><summary class="focus-ring flex cursor-pointer list-none items-center justify-between gap-4 rounded text-sm font-bold"><span>Apakah melayani tamu yang tidak ikut paket kapal?</span><span class="text-xl font-normal text-terracotta transition group-open:rotate-45">+</span></summary><p class="mt-3 pr-6 text-sm leading-6 text-ink/65">Ya. Kurasi dapat berfokus pada aktivitas darat, rekomendasi makan/kopi, dan logistik lokal, tanpa perlu mengikuti paket kapal.</p></details>
+          <details class="group rounded-xl border border-[#e3ddd3] bg-white px-5 py-4"><summary class="focus-ring flex cursor-pointer list-none items-center justify-between gap-4 rounded text-sm font-bold"><span>Apakah vendor dijamin tersedia dan sesuai ekspektasi?</span><span class="text-xl font-normal text-terracotta transition group-open:rotate-45">+</span></summary><p class="mt-3 pr-6 text-sm leading-6 text-ink/65">Kami membagikan kontak berdasarkan kurasi dan pengalaman lokal, tetapi ketersediaan, harga, kualitas layanan, keselamatan, dan transaksi merupakan tanggung jawab penyedia dan pengguna. Konfirmasikan detail langsung dengan vendor.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORM / CTA -->
+    <section id="konsultasi" class="relative overflow-hidden py-16 sm:py-24">
+      <div class="pointer-events-none absolute -left-28 top-12 h-72 w-72 rounded-full bg-[#e9dfd2]/70 blur-3xl"></div>
+      <div class="relative mx-auto grid max-w-7xl gap-10 px-5 sm:px-8 lg:grid-cols-[.85fr_1.15fr] lg:items-center lg:gap-16 lg:px-12">
+        <div><p class="text-xs font-bold uppercase tracking-[.2em] text-terracotta">Mulai dari cerita Anda</p><h2 class="serif mt-3 text-3xl leading-tight text-ink sm:text-4xl">Rencana sederhana pun boleh dibantu.</h2><p class="mt-4 max-w-md text-sm leading-6 text-ink/65 sm:text-base sm:leading-7">Isi yang sudah Anda tahu. Setelah tombol diklik, WhatsApp akan terbuka dengan pesan yang siap Anda tinjau dan kirim.</p><div class="mt-6 flex items-center gap-3 text-xs text-ink/60"><span class="grid h-9 w-9 place-items-center rounded-full bg-mist text-ocean"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-11.2 6.5L4 19l1.1-4.5A7.5 7.5 0 1 1 20 11.5Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Tidak ada pembayaran otomatis dari halaman ini.</span></div></div>
+        <form id="wa-form" class="rounded-[1.5rem] border border-[#ebe5dc] bg-white p-5 shadow-soft sm:p-8">
+          <div class="grid gap-5 sm:grid-cols-2">
+            <label class="block text-xs font-semibold text-ink/75">Tanggal rencana tiba
+              <input id="arrival-date" type="date" class="focus-ring mt-2 min-h-11 w-full rounded-lg border border-[#ded9d1] bg-cream px-3 text-sm text-ink" required>
+            </label>
+            <label class="block text-xs font-semibold text-ink/75">Jumlah orang
+              <select id="group-size" class="focus-ring mt-2 min-h-11 w-full rounded-lg border border-[#ded9d1] bg-cream px-3 text-sm text-ink" required>
+                <option value="" disabled selected>Pilih jumlah</option><option>1 orang</option><option>2 orang</option><option>3–4 orang</option><option>5–6 orang</option><option>7 orang atau lebih</option>
+              </select>
+            </label>
+            <label class="block text-xs font-semibold text-ink/75 sm:col-span-2">Pilih paket
+              <select id="package" class="focus-ring mt-2 min-h-11 w-full rounded-lg border border-[#ded9d1] bg-cream px-3 text-sm text-ink" required>
+                <option value="" disabled selected>Pilih layanan yang diminati</option><option value="Review & Rapikan Itinerary — Rp150.000">Review & Rapikan Itinerary — Rp150.000</option><option value="Pre-Trip Kurasi + Concierge WA — Rp250.000">Pre-Trip Kurasi + Concierge WA — Rp250.000</option><option value="Belum yakin, ingin konsultasi dulu">Belum yakin, ingin konsultasi dulu</option>
+              </select>
+            </label>
+            <label class="block text-xs font-semibold text-ink/75 sm:col-span-2">Catatan singkat <span class="font-normal text-ink/45">(opsional)</span>
+              <textarea id="notes" rows="3" maxlength="500" placeholder="Contoh: tiba bersama orang tua, suka kuliner lokal, ingin agenda yang tidak terlalu padat…" class="focus-ring mt-2 w-full resize-y rounded-lg border border-[#ded9d1] bg-cream px-3 py-3 text-sm leading-5 text-ink placeholder:text-ink/35"></textarea>
+            </label>
+          </div>
+          <button type="submit" class="focus-ring mt-6 inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-terracotta px-5 text-sm font-bold text-white transition hover:bg-[#ad6845]">Kirim ke WhatsApp <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-11.2 6.5L4 19l1.1-4.5A7.5 7.5 0 1 1 20 11.5Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <p id="form-status" class="mt-3 min-h-4 text-center text-xs text-ink/50" aria-live="polite">Pesan akan dibuka di WhatsApp untuk Anda periksa sebelum dikirim.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-[#e9e3d9] bg-white">
+    <div class="mx-auto flex max-w-7xl flex-col gap-5 px-5 py-7 sm:px-8 md:flex-row md:items-center md:justify-between lg:px-12">
+      <div><p class="text-sm font-bold tracking-[.08em] text-ocean">Kurasi Labuan Bajo</p><p class="mt-1 text-xs text-ink/55">Labuan Bajo, Nusa Tenggara Timur</p></div>
+      <p class="max-w-2xl text-xs leading-5 text-ink/55">Layanan independen untuk kurasi dan koordinasi informasi lokal. Bukan biro perjalanan, operator tur, atau penjual tiket/kapal. Pemesanan, pembayaran, keselamatan, dan kebijakan vendor menjadi tanggung jawab masing-masing penyedia dan pengguna.</p>
+      <p class="shrink-0 text-[10px] text-ink/40">© <span id="year"></span> Kurasi Labuan Bajo</p>
+    </div>
+  </footer>
+
+  <script>
+    // Nomor tujuan WhatsApp format internasional tanpa tanda + atau spasi.
+    const WHATSAPP_NUMBER = '6285337591753';
+
+    // Tab interaktif untuk preview itinerary, termasuk navigasi keyboard dasar.
+    const tabs = Array.from(document.querySelectorAll('[role="tab"][data-day]'));
+    const panels = Array.from(document.querySelectorAll('.day-panel'));
+    function activateTab(tab, moveFocus = false) {
+      tabs.forEach((item) => {
+        const active = item === tab;
+        item.setAttribute('aria-selected', String(active));
+        item.tabIndex = active ? 0 : -1;
+      });
+      panels.forEach((panel) => {
+        const active = panel.id === tab.getAttribute('aria-controls');
+        panel.hidden = !active;
+        panel.classList.toggle('hidden', !active);
+      });
+      if (moveFocus) tab.focus();
+    }
+    tabs.forEach((tab, index) => {
+      tab.addEventListener('click', () => activateTab(tab));
+      tab.addEventListener('keydown', (event) => {
+        let nextIndex = index;
+        if (event.key === 'ArrowRight') nextIndex = (index + 1) % tabs.length;
+        else if (event.key === 'ArrowLeft') nextIndex = (index - 1 + tabs.length) % tabs.length;
+        else if (event.key === 'Home') nextIndex = 0;
+        else if (event.key === 'End') nextIndex = tabs.length - 1;
+        else return;
+        event.preventDefault();
+        activateTab(tabs[nextIndex], true);
+      });
+    });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const arrivalDate = document.getElementById('arrival-date');
+    arrivalDate.min = new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+    document.getElementById('wa-form').addEventListener('submit', (event) => {
+      event.preventDefault();
+      const status = document.getElementById('form-status');
+      const date = document.getElementById('arrival-date').value;
+      const people = document.getElementById('group-size').value;
+      const packageName = document.getElementById('package').value;
+      const notes = document.getElementById('notes').value.trim();
+      if (!date || !people || !packageName) {
+        status.textContent = 'Mohon lengkapi tanggal, jumlah orang, dan paket yang diminati.';
+        return;
+      }
+      if (!/^\d{10,15}$/.test(WHATSAPP_NUMBER) || WHATSAPP_NUMBER.includes('X')) {
+        status.textContent = 'Nomor WhatsApp masih berupa placeholder. Ganti WHATSAPP_NUMBER di kode sebelum digunakan.';
+        return;
+      }
+      const formattedDate = new Intl.DateTimeFormat('id-ID', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(date + 'T00:00:00Z'));
+      const message = [
+        'Halo Kurasi Labuan Bajo, saya ingin bertanya tentang layanan itinerary lokal dan pre-trip concierge.',
+        '',
+        `Tanggal rencana tiba: ${formattedDate}`,
+        `Jumlah orang: ${people}`,
+        `Paket yang diminati: ${packageName}`,
+        `Catatan: ${notes || 'Belum ada'}`
+      ].join('\n');
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+      window.open(url, '_blank', 'noopener,noreferrer');
+      status.textContent = 'WhatsApp dibuka dengan draf pesan. Silakan tinjau lalu kirim.';
+    });
+  </script>
+</body>
+</html>
